@@ -1,0 +1,4 @@
+code 3
+name 1.2
+apk https://raw.githubusercontent.com/shahwaleedcom/adfreetube/main/AdFreeTube.apk
+notes Autopilot: ad rules update by themselves

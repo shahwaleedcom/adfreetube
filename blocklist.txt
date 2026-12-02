@@ -1,0 +1,19 @@
+# AdFree Tube block list. One per line: host <part of host> or path <part of URL>
+host doubleclick.net
+host googleadservices.com
+host googlesyndication.com
+host google-analytics.com
+host googletagservices.com
+host googletagmanager.com
+host adservice.google.
+host imasdk.googleapis.com
+host ads.youtube.com
+host pagead2.
+path /api/stats/ads
+path /pagead/
+path /ptracking
+path /get_midroll_info
+path /api/stats/atr
+path /ad_break
+path /pcs/activeview
+path /generate_204?ad

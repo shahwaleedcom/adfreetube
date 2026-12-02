@@ -1,4 +1,4 @@
-code 3
-name 1.2
-apk https://raw.githubusercontent.com/shahwaleedcom/adfreetube/main/AdFreeTube.apk
-notes Autopilot: ad rules update by themselves
+code 4
+name 1.3
+apk https://raw.githubusercontent.com/shahwaleedcom/adfreetube/main/AdFreeTube-1.3.apk
+notes Car screen: watch ad-free videos on Android Auto while parked
